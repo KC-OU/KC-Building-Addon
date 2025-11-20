@@ -1,0 +1,7 @@
+<!-- -->
+    "dependencies": [
+        {
+            "uuid": "44aafcd9-2c38-40cb-9bd1-cb110c2f43b9",
+            "version": [0, 0, 1]
+        }
+    ]

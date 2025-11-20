@@ -1,0 +1,18 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "KC Building Pack, improve your building needs.",
+        "name": "KC-Building-Pack",
+        "uuid": "a085cf42-faae-4c42-8534-a6405be39d3d",
+        "version": [ 0, 0, 1 ],
+        "min_engine_version": [ 1, 21, 120 ]
+    },
+    "modules": [
+        {
+            "description": "KC Building Pack, improve your building needs.",
+            "type": "data",
+            "uuid": "4a712684-76e1-445a-86e6-1c5c2282aaaf",
+            "version": [0, 0, 1]
+        }
+    ]
+}
